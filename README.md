@@ -246,5 +246,4 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ## 👨‍💻 Author
 
 **Joshua Jupiter** — [@AceTech101](https://github.com/AceTech101)
-
-> Built with ❤️ from Barbados 🇧🇧 | [CodedByJosh](https://codedbyjosh.com)
+ | [CodedByJosh](https://codedbyjosh.com)
